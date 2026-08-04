@@ -38,7 +38,7 @@ Figure 1. **Acquisition platform and time synchronization.** (a) illustrates the
 | Industrial PC            | Advantech MIC-770   | Intel i7-9700E, 32GB DDR4, 1TB SSD     | -                              |
 | Robot Chassis            | AgileX Scout 2.0    | 4WD, 930x699x349mm, 67kg, 1.5m/s, <30°  | -                              |
 
-$^{1}$L: Long baseline. $^{2}$S: Short baseline. $^{3}$B: Baseline
+L: Long baseline. S: Short baseline. B: Baseline
 
 We have released two sequences, Building02_part.bag and MeadWood02_part.bag[(baidu)](https://pan.baidu.com/s/1hkpzzfjHsreBUiq2YtIHxQ?pwd=v68y), and all sequences will be released after the paper is accepted.
 
