@@ -88,6 +88,7 @@ python evcste/main_evcs_uate.py tum <GT_file> <est_file> -a -p
 python evcste/main_evcs_urpe.py tum <GT_file> <est_file> -a -u m
 ```
 
-## Acknowledgements
-Thanks the open source code :
+## ACKNOWLEDGEMENTS
+Thanks the open source code:
+
 [evo](https://github.com/MichaelGrupp/evo)
