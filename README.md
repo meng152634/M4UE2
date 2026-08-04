@@ -46,37 +46,30 @@ We have released two sequences, Building02_part.bag and MeadWood02_part.bag[(bai
 
 An overview of GUIDE:
 
-| Sequences/State |         Type          | Duration/s | Distance/m | Size  |          Degradation          |
+| Sequences/State |         Feature       | Duration/s | Distance/m | Size  |          Degradation          |
 | --------------- | :-------------------: | :--------: | :--------: | :---: | :---------------------------: |
-| **Building01**  |       building        |            |            |       |                               |
-| **Building02**  |  building,vegetation  |   286.30   |   370.65   | 19.8  |                               |
-| **Building03**  |    building, dark     |            |            |       |           Low-Light           |
-| **Building04**  |           -           |            |            |       |                               |
-| **Building05**  |       building        |            |            |       |      Signal Obstruction       |
-| **Building06**  |           -           |            |            |       |                               |
-| **Building07**  |    building, dark     |            |            |       | Low-Light, Signal Obstruction |
-| **Street01**    | road, car, vegetation |   447.39   |   481.26   | 29.7  |                               |
-| **Street02**    |   road, vegetation    |            |            |       |                               |
-| **Street03**    | road, car, vegetation |            |            |       |                               |
-| **Street04**    | road, car, vegetation |   173.84   |   206.58   | 11.7  |                               |
-| **Meadow01**    |                       |   374.84   |            | 54.1  |                               |
-| **Meadow02**    |                       |   399.04   |            | 35.3  |                               |
-| **MeadWood01**  |                       |   581.31   |            | 47.4  |                               |
-| **MeadWood02**  |  meadows, woods, sun  |   660.30   |   705.68   | 53.4  |                               |
-| **MeadWood03**  |                       |   501.05   |            | 35.5  |                               |
-| **MeadWood04**  |                       |   416.43   |            | 25.1  |                               |
-| **MeadWood05**  | meadows, woods, dark  |   673.64   |   662.93   | 32.6  |                               |
-| **Park01**      |   park, bush, snow    |  2633.97   |  3404.65   | 164.0 |                               |
-| **Park02**      |                       |   367.15   |            | 25.7  |                               |
-| **Park03**      |                       |   812.21   |            | 53.0  |                               |
-| **Park04**      |                       |   846.74   |            | 53.7  |                               |
-| **Park05**      |                       |            |            |       |                               |
-| **Park06**      |                       |            |            |       |                               |
-| **Park07**      |                       |            |            |       |                               |
-| **Park08**      |                       |            |            |       |                               |
-| **Wasteland01** |    wasteland, snow    |   823.00   |  1015.40   | 49.7  |                               |
-| **Wasteland02** |   wasteland, snow,    |            |            |       |                               |
-
+| **Building02**  |  building,vegetation  |   286.30   |   370.65   | 19.8  |         Non-Degraded          |
+| **Building03**  |    building, dark     |   265.40   |   358.26   | 16.8  |           Low-Light           |
+| **Building05**  |       building        |   216.32   |   257.74   | 14.3  |      Signal Obstruction       |
+| **Building07**  |    building, dark     |   223.60   |   301.92   | 16.2  | Low-Light, Signal Obstruction |
+| **Street01**    | road, car, vegetation |   447.39   |   481.26   | 29.7  |         Non-Degraded          |
+| **Street04**    | road, car, vegetation |   173.84   |   206.58   | 11.7  |         Non-Degraded          |
+| **Meadow01**    | meadows, tree, sun    |   374.84   |   564.51   | 54.1  | Low Texture, Similar Texture  |
+| **Meadow02**    | meadows, tree, sun    |   399.04   |   363.93   | 35.3  | Low Texture, Similar Texture  |
+| **MeadWood01**  | meadows, woods, backlighting, person |   581.31   | 608.74 | 47.4  | Similar Texture, Illumination Change, Dynamic |
+| **MeadWood02**  |  meadows, woods, sun  |   660.30   |   705.68   | 53.4  | Similar Texture, Illumination Change       |
+| **MeadWood03**  | meadows, woods, backlighting, dusk |   501.05   | 447.94 | 35.5  | Similar Texture, Illumination Change, Open Space |
+| **MeadWood04**  |  meadows, woods, dark              |   416.43   | 454.28 | 25.1  | Low Texture, Low-Light, Open Space |
+| **MeadWood05**  | meadows, woods, dark  |   673.64   |   662.93   | 32.6  |  Low-Light, Open Space        |
+| **Park01**      | park, bush, snow, person, cloudy, long |  2633.97   |  3404.65   | 164.0 | Weak Geometric, Signal Obstruction, Dynamic |
+| **Park02**      | park, bush, snow, person, cloudy | 367.15 | 440.55 | 25.7 | Illumination Change, Similar Texture, Dynamic, weak Geometric |
+| **Park03**      | park, bush, snow, person, cloudy | 812.21 | 1033.05 | 53.0  | Similar Texture, Dynamic, weak Geometric  |
+| **Park04**      | park, bush, snow, dusk, person         |   846.74   | 1063.64 | 53.7  | Similar Texture, Low-Light, Weak Geometric, Dynamic |
+| **Park05**      | park, bush, snow                       | 888.58 | 1060.54 | 64.8 | Similar Texture, Weak Texture |
+| **Park06**      | park, bush, snow, road                 | 986.84 | 1312.71 | 70.5 | Similar Texture, Structure-Unstructure switch |
+| **Park07**      | park, bush, snow                       | 1331.90 | 1679.08 | 96.6 | Similar Texture, Weak Geometric |
+| **Park08**      | park, bush, snow, long | 1577.52 | 2081.36 | 104.9 | Illumination Change, Weak Geometric, Signal Obstruction |
+| **Wasteland01** |    wasteland, snow    |   823.00   |  1015.40   | 49.7  | Low Texture, Open Space, Weak Geometric       |
 
 
 ## ACCURACY EVALUATION METRICS
