@@ -27,16 +27,16 @@ Figure 1. **Acquisition platform and time synchronization.** (a) illustrates the
 
 | Sensors/Devices          | Model               | Specification                                                | ROS Message Type               |
 | ------------------------ | ------------------- | ------------------------------------------------------------ | ------------------------------ |
-| Stereo Camera (L)$^{1}$  | Basler acA1920-40gc | B$^{3}$=30cm, 1920$\times$1200, 1/1.2$^{\prime\prime}$, $84.0^{\circ}\times65.5^{\circ}$, 20Hz | sensor\_msgs/CompressedImage   |
-| Stereo Camera (S)$^{2}$  | Bumblebee@2-08S2    | B=12cm, 1024$\times$768, 1/3$^{\prime\prime}$, $97.0^{\circ}\times66^{\circ}$, 20Hz | sensor\_msgs/CompressedImage   |
-| Spinning LiDAR           | Velodyne VLP-32C    | 32C, $360^{\circ}\times 40^{\circ}$, $\pm2cm@200m$, 10Hz     | sensor\_msgs/PonitCloud2       |
-| Solid-state LiDAR        | Livox HAP (TX)      | $120^{\circ}\times 25^{\circ}$, $\pm2cm@150m$, 10Hz          | livox\_ros\_driver2/CustomMsg  |
-| GNSS (Base station)      | NovAtel PwrPak7     | RTK $1cm+1ppm$, no IMU                                       | novatel\_oem7\_msgs/Oem7RawMsg |
-| GNSS/INS (Rover station) | NovAtel PwrPak7D-E2 | Dual antenna GNSS, PPS output, RTK $1cm+1ppm$                | novatel\_oem7\_msgs/Oem7RawMsg |
-| Navigation IMU           | Epson G370          | 6-axis, 200Hz, NovAtel built-in                              | sensor\_msgs/Imu               |
-| Consumer IMU             | BMI088              | 6-axis, 200Hz, Livox HAP built-in                            | sensor\_msgs/Imu               |
-| Industrial PC            | Advantech MIC-770   | Intel i7-9700E, 32GB DDR4, 1TB SSD                           | -                              |
-| Robot Chassis            | AgileX Scout 2.0    | 4WD, $930\times699\times349mm$, 67kg, 1.5m/s, $<30^{\circ}$  | -                              |
+| Stereo Camera (L)  | Basler acA1920-40gc | B=30cm, 1920x1200, 1/1.2", 84.0°x65.5°, 20Hz | sensor\_msgs/CompressedImage   |
+| Stereo Camera (S)  | Bumblebee@2-08S2    | B=12cm, 1024x768, 1/3", 97.0°x66°, 20Hz | sensor\_msgs/CompressedImage   |
+| Spinning LiDAR           | Velodyne VLP-32C    | 32C, 360°x40°, ±2cm@200m, 10Hz     | sensor\_msgs/PonitCloud2       |
+| Solid-state LiDAR        | Livox HAP (TX)      | 120°x25°, ±2cm@150m, 10Hz          | livox\_ros\_driver2/CustomMsg  |
+| GNSS (Base station)      | NovAtel PwrPak7     | RTK 1cm+1ppm, no IMU                   | novatel\_oem7\_msgs/Oem7RawMsg |
+| GNSS/INS (Rover station) | NovAtel PwrPak7D-E2 | Dual antenna GNSS, PPS output, RTK 1cm+1ppm | novatel\_oem7\_msgs/Oem7RawMsg |
+| Navigation IMU           | Epson G370          | 6-axis, 200Hz, NovAtel built-in        | sensor\_msgs/Imu               |
+| Consumer IMU             | BMI088              | 6-axis, 200Hz, Livox HAP built-in      | sensor\_msgs/Imu               |
+| Industrial PC            | Advantech MIC-770   | Intel i7-9700E, 32GB DDR4, 1TB SSD     | -                              |
+| Robot Chassis            | AgileX Scout 2.0    | 4WD, 930x699x349mm, 67kg, 1.5m/s, <30°  | -                              |
 
 $^{1}$L: Long baseline. $^{2}$S: Short baseline. $^{3}$B: Baseline
 
@@ -47,7 +47,7 @@ We have released two sequences, Building02_part.bag and MeadWood02_part.bag[(bai
 An overview of GUIDE:
 
 | Sequences/State |         Feature       | Duration/s | Distance/m | Size  |          Degradation          |
-| --------------- | :-------------------: | :--------: | :--------: | :---: | :---------------------------: |
+| --------------- | :------------------- | :--------: | :--------: | :---: | :--------------------------- |
 | **Building02**  |  building,vegetation  |   286.30   |   370.65   | 19.8  |         Non-Degraded          |
 | **Building03**  |    building, dark     |   265.40   |   358.26   | 16.8  |           Low-Light           |
 | **Building05**  |       building        |   216.32   |   257.74   | 14.3  |      Signal Obstruction       |
