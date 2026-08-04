@@ -46,14 +46,6 @@ We have released two sequences, Building02_part.bag and MeadWood02_part.bag[(bai
 
 An overview of GUIDE:
 
-| State/Sequences | Building01 | Building02 | Street01 | Street02 | Street03 | Street04 | Meadow01 | Meadow02 | MeadWood01 | MeadWood02 | MeadWood03 | MeadWood04 | MeadWood05 | Park01 | Park02 | Park03 | Park04 | Park05 | Park06 | Park07 | Park08 | Wasteland01 | Wasteland02 |
-| --------------- | ---------- | ---------- | -------- | -------- | -------- | -------- | -------- | -------- | ---------- | ---------- | ---------- | ---------- | ---------- | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ----------- | ----------- |
-| Type            |            |            |          |          |          |          |          |          |            |            |            |            |            |        |        |        |        |        |        |        |        |             |             |
-| Durations/s     |            |            |          |          |          |          |          |          |            |            |            |            |            |        |        |        |        |        |        |        |        |             |             |
-| Distance/m      |            |            |          |          |          |          |          |          |            |            |            |            |            |        |        |        |        |        |        |        |        |             |             |
-| Size            |            |            |          |          |          |          |          |          |            |            |            |            |            |        |        |        |        |        |        |        |        |             |             |
-| Degradation     |            |            |          |          |          |          |          |          |            |            |            |            |            |        |        |        |        |        |        |        |        |             |             |
-
 | Sequences/State |         Type          | Duration/s | Distance/m | Size  |          Degradation          |
 | --------------- | :-------------------: | :--------: | :--------: | :---: | :---------------------------: |
 | **Building01**  |       building        |            |            |       |                               |
